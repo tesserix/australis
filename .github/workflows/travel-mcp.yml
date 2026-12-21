@@ -16,7 +16,7 @@ jobs:
       matrix:
         package: [servers/booking-demand-mcp, servers/klook-experiences-mcp]
     container:
-      image: ghcr.io/tesserix/base-python-adk-3.14:20260912@sha256:4cbbea807dc3af7664824e7e270a9618eaa49cb16806c83d58236ce3c2aba523
+      image: ghcr.io/tesserix/base-python-adk-3.14:20261221@sha256:e568af865b7213021532c1ed03f9ffc49a83ff5668e9d38a6f5f851cd96d6f6f
       options: --user root
     defaults:
       run:
